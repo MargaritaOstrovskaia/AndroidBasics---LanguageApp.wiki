@@ -1,8 +1,8 @@
-##LanguageApp is learning progect.
+## LanguageApp is learning progect.
 
-###In fist lesson `"LanguageApp lesson-1"` we try to use:
+### In fist lesson `"LanguageApp lesson-1"` we try to use:
 - how work with listeners
- - create your own listeners `NumbersClickListener`
- - use attribute `onClick`
- - how use default listener
+     - [create your own listeners `NumbersClickListener`](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/Create-your-own-listener)
+     - [use attribute `onClick`]()
+     - [how use default listener]()
 - 
