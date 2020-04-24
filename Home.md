@@ -17,4 +17,4 @@ Project designed from practice sets from Udacity Android Developers course **"An
 - [create custom Adapter to set data of numbers to ListView](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/Create-custom-Adapter-to-set-data-of-numbers-to-ListView)
 
 **ListView + ArrayAdapter**
-<br>Professional developers use this tools to help them identify ways that they can minimize resource usage on their app.</br>
+<br>Professional developers use this tools to help them identify ways that they can minimize resource usage on their app.
