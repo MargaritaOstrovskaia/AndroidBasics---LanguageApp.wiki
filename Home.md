@@ -22,6 +22,16 @@ Project designed from practice sets from Udacity Android Developers course **"An
 ### In project `"LanguageApp lesson-3"`
 Use an external library to add audio to your app.
 <br>Solidify your understanding of the `Activity Lifecycle` and `Audio Playback`.
+
+**These were the steps to add images to the app:**
+- Modify list item layout to include an image (use placeholder image)
+- Add in all image files
+- Modify Word class to store image resource ID
+- Update WordAdapter to display correct image for each list item
+- Fix PhrasesActivity to hide images
+
+**Next steps:**
 - add song files.
+- [play a sound](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/MediaPlayer) when a TextView is clicked.
 - realize [Ripple touch effect](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/Ripple-touch-effect).
 - realize [Managing audio focus](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/Managing-audio-focus).
