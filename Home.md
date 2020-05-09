@@ -24,14 +24,24 @@ Use an external library to add audio to your app.
 <br>Solidify your understanding of the `Activity Lifecycle` and `Audio Playback`.
 
 **These were the steps to add images to the app:**
-- Modify list item layout to include an image (use placeholder image)
-- Add in all image files
-- Modify Word class to store image resource ID
-- Update WordAdapter to display correct image for each list item
-- Fix PhrasesActivity to hide images
+1. Modify list item layout to include an image (use placeholder image)
+2. Add in all image files
+3. Modify Word class to store image resource ID
+4. Update WordAdapter to display correct image for each list item
+5. Fix PhrasesActivity to hide images
 
 **Next steps:**
-- add song files.
-- [play a sound](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/MediaPlayer) when a TextView is clicked.
-- realize [Managing audio focus](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/Managing-audio-focus).
-- realize [Ripple touch effect](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/Ripple-touch-effect).
+1. add song files.
+2. [play a sound](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/MediaPlayer) when a TextView is clicked.
+3. realize [Managing audio focus](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/Managing-audio-focus).
+4. realize [Ripple touch effect](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/Ripple-touch-effect).
+
+### In project `"LanguageApp lesson-4"`
+Modify the structure of the Miwok app and make a smoother user experience.
+<br>In this final section of the course, we'll explore some new Navigation Patterns (ways for a user to move through an app) as well as an important concept called Fragments.
+
+**Our steps:**
+1. Review a Sample App
+2. Refactor the logic for the four activities to use Fragments
+3. Modify Main Activity so that it uses a ViewPager
+4. Add Tabs
