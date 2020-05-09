@@ -2,6 +2,7 @@ Project designed from practice sets from Udacity Android Developers course **"An
 <br>It's learning progect.</br>
 
 ### In project `"LanguageApp lesson-1"`
+<img src="https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/blob/master/screenshots/app_1_1.png" height="20%" width="20%"> <img src="https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/blob/master/screenshots/app_1_2.png" height="20%" width="20%">
 - add views in `LinierLayout`:
      - [with wile-loop](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/Add-views-in-LinierLayout-with-wile-loop)
      - [with wile-loop](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/Add-views-in-LinierLayout-with-for-loop)
@@ -12,6 +13,7 @@ Project designed from practice sets from Udacity Android Developers course **"An
      - [use default listener](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/How-use-default-listener)
 
 ### In project `"LanguageApp lesson-2"`
+<img src="https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/blob/master/screenshots/app_2_1.png" height="20%" width="20%"> <img src="https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/blob/master/screenshots/app_2_2.png" height="20%" width="20%">
 - change LinearLayout to ListView and GridView
 - [use ArrayAdapter to set list of color to GridView](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/Use-ArrayAdapter-to-set-list-of-color-to-GridView)
 - [create custom Adapter to set data of numbers to ListView](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/Create-custom-Adapter-to-set-data-of-numbers-to-ListView)
@@ -20,6 +22,7 @@ Project designed from practice sets from Udacity Android Developers course **"An
 <br>Professional developers use this tools to help them identify ways that they can minimize resource usage on their app.
 
 ### In project `"LanguageApp lesson-3"`
+<img src="https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/blob/master/screenshots/app_3_1.png" height="20%" width="20%"> <img src="https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/blob/master/screenshots/app_3_2.png" height="20%" width="20%"> <img src="https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/blob/master/screenshots/app_3_3.png" height="20%" width="20%">
 Use an external library to add audio to your app.
 <br>Solidify your understanding of the `Activity Lifecycle` and `Audio Playback`.
 
@@ -37,6 +40,7 @@ Use an external library to add audio to your app.
 4. realize [Ripple touch effect](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/Ripple-touch-effect).
 
 ### In project `"LanguageApp lesson-4"`
+<img src="https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/blob/master/screenshots/app_4_1.png" height="20%" width="20%"> <img src="https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/blob/master/screenshots/app_4_2.png" height="20%" width="20%"> <img src="https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/blob/master/screenshots/app_4_3.png" height="20%" width="20%"> <img src="https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/blob/master/screenshots/app_4_4.png" height="20%" width="20%">
 Modify the structure of the Miwok app and make a smoother user experience.
 <br>In this final section of the course, we'll explore some new Navigation Patterns (ways for a user to move through an app) as well as an important concept called Fragments.
 
