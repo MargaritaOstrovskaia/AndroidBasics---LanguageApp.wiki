@@ -23,5 +23,5 @@ Project designed from practice sets from Udacity Android Developers course **"An
 Use an external library to add audio to your app.
 <br>Solidify your understanding of the `Activity Lifecycle` and `Audio Playback`.
 - add song files.
-- realize Ripple touch effect.
-- realize Managing audio focus.
+- realize [Ripple touch effect](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/Ripple-touch-effect).
+- realize [Managing audio focus](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/Managing-audio-focus).
