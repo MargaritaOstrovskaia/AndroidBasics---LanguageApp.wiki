@@ -1,5 +1,4 @@
 Project designed from practice sets from Udacity Android Developers course **"Android Basics by Google Nanodegree Program"**.
-<br>It's learning progect.</br>
 
 ### In project `"LanguageApp lesson-1"`
 <img src="https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/blob/master/screenshots/app_1_1.png" height="20%" width="20%"> <img src="https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/blob/master/screenshots/app_1_2.png" height="20%" width="20%">
@@ -45,7 +44,9 @@ Modify the structure of the Miwok app and make a smoother user experience.
 <br>In this final section of the course, we'll explore some new Navigation Patterns (ways for a user to move through an app) as well as an important concept called Fragments.
 
 **Our steps:**
-1. Review a Sample App
-2. Refactor the logic for the four activities to use Fragments
-3. Modify Main Activity so that it uses a ViewPager
-4. Add Tabs
+1. Refactor the logic for the four activities to use Fragments
+2. Modify Main Activity so that it uses a ViewPager
+3. Add Tabs
+
+[How create ViewPager with tabs?](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/Create-ViewPager-with-tabs)
+[Refactor Activity to Fragment](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/Refactor-Activity-to-Fragment)
