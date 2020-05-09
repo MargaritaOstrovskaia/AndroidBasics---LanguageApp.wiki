@@ -49,4 +49,4 @@ Modify the structure of the Miwok app and make a smoother user experience.
 3. Add Tabs
 
 [How create ViewPager with tabs?](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/Create-ViewPager-with-tabs)
-[Refactor Activity to Fragment](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/Refactor-Activity-to-Fragment)
+<br>[Refactor Activity to Fragment](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/Refactor-Activity-to-Fragment)
