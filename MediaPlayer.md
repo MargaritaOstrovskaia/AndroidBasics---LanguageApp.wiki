@@ -72,3 +72,5 @@ public class ColorsActivity extends AppCompatActivity {
         releaseMediaPlayer();
     }
 ```
+
+**Next:** [add Managing audio focus](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/Managing-audio-focus).
