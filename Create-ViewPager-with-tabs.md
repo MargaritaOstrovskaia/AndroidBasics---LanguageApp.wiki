@@ -15,11 +15,6 @@ public class ColorsFragment extends Fragment {
         // add your code here
         return rootView;
     }
-
-    @Override
-    public void onStop() {
-        super.onStop();
-    }
 }
 ```
 <br>Fragment resource file:
