@@ -33,5 +33,5 @@ Use an external library to add audio to your app.
 **Next steps:**
 - add song files.
 - [play a sound](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/MediaPlayer) when a TextView is clicked.
-- realize [Ripple touch effect](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/Ripple-touch-effect).
 - realize [Managing audio focus](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/Managing-audio-focus).
+- realize [Ripple touch effect](https://github.com/MargaritaOstrovskaia/AndroidBasics---LanguageApp/wiki/Ripple-touch-effect).
